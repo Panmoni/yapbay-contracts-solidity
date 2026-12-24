@@ -32,7 +32,7 @@ The `YapBayEscrow` smart contract facilitates secure peer-to-peer transactions b
 
 ## Prerequisites
 
-- **Node.js**: v16.x or higher.
+- **Node.js**: v22.x or higher.
 - **npm**: v8.x or higher.
 - **Hardhat**: Ethereum development environment.
 - **Celo Network Access**: Either a local node or a remote endpoint (e.g., Alfajores testnet).
