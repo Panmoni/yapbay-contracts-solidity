@@ -125,7 +125,8 @@ describe("YapBayEscrow", function () {
           0, // fiat_deadline is 0 at creation
           false, // not sequential
           ethers.ZeroAddress,
-          await time.latest()
+          await time.latest(),
+          await escrow.VERSION()
         );
     });
     
@@ -159,7 +160,8 @@ describe("YapBayEscrow", function () {
           0, // fiat_deadline is 0 at creation
           true, // sequential
           sequentialAddress,
-          await time.latest()
+          await time.latest(),
+          await escrow.VERSION()
         );
     });
     
